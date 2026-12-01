@@ -1,42 +1,43 @@
-# Vanshu — Software Developer Portfolio
+# Vansh Tripathi — Creative Design Portfolio
 
-A responsive, dark, cinematic personal portfolio built with plain HTML, CSS, and JavaScript. Designed as a beginner-friendly starting point that can be edited entirely through GitHub's mobile website.
+A responsive, cinematic portfolio for Vansh Tripathi, Thumbnail Designer & Graphic Designer.
 
 ## Preview
 
-This project is hosted in the repository: https://github.com/vanshtripathi757-bot/Vanshuu
+Repository: https://github.com/vanshtripathi757-bot/Vanshuu
 
-## Features
+## Built with
 
-- Responsive layout for phones, tablets, and desktop
-- Dark visual theme with blue/violet accents
-- Hero section, project cards, about section, skills, learning roadmap, and contact CTA
-- Lightweight CSS animation and no external dependencies
-- Single-file starter, easy to understand and customize
+- Semantic HTML
+- CSS (responsive layouts, glass surfaces, reduced-motion support)
+- Vanilla JavaScript (mobile navigation, portfolio filters, preview modal, contact form)
+- Google Fonts: Anton, Inter, Space Grotesk
 
-## Run locally
+No build step or package installation is required. The site is intentionally lightweight and can be edited from GitHub on a phone.
 
-Open `index.html` in any modern browser.
+## Before publishing
+
+1. Open `index.html`.
+2. Find `const SITE_CONFIG` near the bottom.
+3. Add your real contact email and social profile URLs.
+4. Replace the six clearly labelled concept placeholder cards with your own exported design images and project details.
+5. Replace the VT profile monogram with a portrait if you want a photo-based profile.
+6. Test the site on a phone.
+
+The contact form uses a `mailto:` handoff after `contactEmail` is configured. It does not store submissions or require a backend. For a hosted form endpoint, connect a service such as Formspree or a custom API.
 
 ## Publish with GitHub Pages
 
-1. Open the repository's **Settings**.
-2. Find **Pages** in the sidebar or settings menu.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and `/(root)` folder, then save.
-5. Wait for GitHub Pages to publish the site. The Pages settings screen will show the published URL.
+1. Open repository **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select branch `main` and folder `/(root)`, then save.
+4. Wait for GitHub Pages to publish. The Pages screen will show the live URL.
 
-## Customize before sharing
+## Project structure
 
-- Replace the sample project cards with projects you have actually built.
-- Update the skill list to reflect your current experience honestly.
-- Add your preferred contact method if you want to be contacted.
-- Check every link on a phone before sharing the portfolio publicly.
-
-## Tech stack
-
-HTML · CSS · JavaScript · GitHub Pages
+- `index.html` — complete site, styles, content, and interactions
+- `README.md` — setup and publishing notes
 
 ---
 
-Made by Vanshu while learning software engineering.
+Made for Vansh Tripathi.
